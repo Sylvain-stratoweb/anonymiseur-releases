@@ -1,0 +1,89 @@
+{
+  "mois": "2026-11",
+  "liens_permanents": [
+    {"titre": "CNIL : identifier les données personnelles (anonymisation et pseudonymisation)", "url": "https://www.cnil.fr/fr/identifier-les-donnees-personnelles"},
+    {"titre": "CNIL : pseudonymisation et anonymisation, tableau comparatif", "url": "https://www.cnil.fr/fr/recherche-scientifique-hors-sante-enjeux-et-avantages-de-lanonymisation-et-de-la-pseudonymisation"},
+    {"titre": "G29 : avis 05/2014 sur les techniques d'anonymisation (PDF)", "url": "https://www.cnil.fr/sites/default/files/atoms/files/wp216_fr.pdf"},
+    {"titre": "EDPB : lignes directrices 01/2025 sur la pseudonymisation (PDF, anglais)", "url": "https://www.edpb.europa.eu/system/files/2025-01/edpb_guidelines_202501_pseudonymisation_en.pdf"},
+    {"titre": "ANSSI : guide d'hygiène informatique, 42 mesures", "url": "https://www.ssi.gouv.fr/entreprise/actualite/le-nouveau-guide-dhygiene-informatique-renforcer-la-securite-de-son-systeme-dinformation-en-42-mesures/"}
+  ],
+  "conseils": [
+    {
+      "id": "2026-11-pseudo-reste-personnel",
+      "theme": "pseudonymisation",
+      "titre": "Un document pseudonymisé reste une donnée personnelle",
+      "texte": "Le RGPD et la loi Informatique et Libertés s'appliquent encore à un document pseudonymisé. Seule une anonymisation effective sort le document du RGPD. Nommez le mode « pseudonymisation » dans vos échanges et vos registres.",
+      "liens": [
+        {"titre": "CNIL : pseudonymisation et anonymisation, tableau comparatif", "url": "https://www.cnil.fr/fr/recherche-scientifique-hors-sante-enjeux-et-avantages-de-lanonymisation-et-de-la-pseudonymisation"}
+      ],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-anonymisation-irreversible",
+      "theme": "anonymisation",
+      "titre": "L'anonymisation est irréversible",
+      "texte": "Si vous gardez une table de correspondance, le document est pseudonymisé, pas anonymisé. Choisissez le mode « Anonymiser » quand plus personne ne doit retrouver les identités, vous compris.",
+      "liens": [
+        {"titre": "CNIL : identifier les données personnelles", "url": "https://www.cnil.fr/fr/identifier-les-donnees-personnelles"}
+      ],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-details-indirects",
+      "theme": "relecture",
+      "titre": "Relisez les détails indirects avant d'exporter",
+      "texte": "Une date, un lieu, un métier rare ou une combinaison de ces détails identifient une personne sans son nom. La CNIL recommande de ne jamais considérer un jeu de données brut comme anonyme. La relecture de l'aperçu reste obligatoire.",
+      "liens": [
+        {"titre": "CNIL : identifier les données personnelles", "url": "https://www.cnil.fr/fr/identifier-les-donnees-personnelles"},
+        {"titre": "G29 : avis 05/2014 sur les techniques d'anonymisation (PDF)", "url": "https://www.cnil.fr/sites/default/files/atoms/files/wp216_fr.pdf"}
+      ],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-cle-separee",
+      "theme": "pseudonymisation",
+      "titre": "Rangez la table de correspondance à part",
+      "texte": "Placez la table de correspondance et les documents pseudonymisés dans des emplacements distincts, avec des accès distincts. Le mot de passe du coffre ne se récupère pas : notez-le dans un gestionnaire de mots de passe.",
+      "liens": [
+        {"titre": "EDPB : lignes directrices 01/2025 sur la pseudonymisation (PDF, anglais)", "url": "https://www.edpb.europa.eu/system/files/2025-01/edpb_guidelines_202501_pseudonymisation_en.pdf"}
+      ],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-nir",
+      "theme": "donnees-sensibles",
+      "titre": "Le NIR demande une vigilance particulière",
+      "texte": "Toute utilisation du numéro de sécurité sociale dans un traitement doit être autorisée par un décret en Conseil d'État, dont le décret « cadre NIR » du 19 avril 2019. L'application le masque toujours par défaut. Gardez ce réglage.",
+      "liens": [
+        {"titre": "CNIL : le décret « cadre NIR » en questions", "url": "https://www.cnil.fr/fr/numero-dinscription-des-personnes-dans-le-secteur-social-le-decret-cadre-nir-en-questions"}
+      ],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-ocr-manuscrit",
+      "theme": "usage",
+      "titre": "Relisez chaque scan, surtout l'écriture manuscrite",
+      "texte": "La lecture OCR comprend mal l'écriture à la main. Une zone non lue reste visible dans le document exporté. Parcourez l'aperçu zone par zone et ajoutez les oublis par sélection.",
+      "liens": [],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-objets-incorpores",
+      "theme": "usage",
+      "titre": "Supprimez les objets incorporés dans l'original",
+      "texte": "Un tableur collé dans un Word n'est pas analysé. Le texte visible dans une image insérée dans un Word, un Excel ou un PowerPoint ne l'est pas non plus. Retirez ces éléments de l'original ou traitez-les à part.",
+      "liens": [],
+      "verifie_le": "2026-11-30"
+    },
+    {
+      "id": "2026-11-hygiene-anssi",
+      "theme": "securite",
+      "titre": "Appliquez les mesures de base de l'ANSSI sur le poste",
+      "texte": "L'anonymisation protège les documents, pas le poste qui les traite. Le guide d'hygiène informatique de l'ANSSI détaille 42 mesures de base pour sécuriser un système d'information.",
+      "liens": [
+        {"titre": "ANSSI : guide d'hygiène informatique, 42 mesures", "url": "https://www.ssi.gouv.fr/entreprise/actualite/le-nouveau-guide-dhygiene-informatique-renforcer-la-securite-de-son-systeme-dinformation-en-42-mesures/"}
+      ],
+      "verifie_le": "2026-11-30"
+    }
+  ]
+}
