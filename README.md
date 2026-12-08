@@ -4,9 +4,19 @@ Application **locale** pour pseudonymiser ou anonymiser des documents (Word, Exc
 
 ## ⬇️ Télécharger
 
-👉 **[Télécharger Anonymiseur 1.0.0 pour Windows (64 bits)](https://github.com/Sylvain-stratoweb/anonymiseur-releases/releases/download/v1.0.0/Anonymiseur-Setup-1.0.0.exe)**
+👉 **[Télécharger Anonymiseur 1.0.1 pour Windows (64 bits)](https://github.com/Sylvain-stratoweb/anonymiseur-releases/releases/download/v1.0.1/Anonymiseur-Setup-1.0.1.exe)**
 
-Puis double-cliquez sur `Anonymiseur-Setup-1.0.0.exe` et suivez l'installation (Tesseract OCR est installé automatiquement si absent — utile pour les PDF scannés et images).
+Puis double-cliquez sur `Anonymiseur-Setup-1.0.1.exe` et suivez l'installation (Tesseract OCR est installé automatiquement si absent — utile pour les PDF scannés et images).
+
+## 🆕 Nouveautés (1.0.1 — 2026-12-08)
+
+- **Export PDF** : intégration de `reportlab` pour l'export des PDF texte, formulaires et PDF scannés.
+- **Licence / fin d'essai** : accès conservé au déverrouillage du coffre, aux réglages, aux conseils et à l'onglet *Aide et mises à jour* après expiration de l'essai (pour saisir une licence ou purger les tables existantes).
+- **Word / Excel / PowerPoint** : prise en compte des graphiques, diagrammes, dessins Excel, noms d'onglets (`workbook.xml`), champs `instrText` et liens externes `mailto:` ; nettoyage EXIF étendu aux images `.webp`.
+- **Détection & interface** : reconnaissance multi-colonnes des étiquettes séparées par des espaces, conservation des tirets dans les noms de fichiers (`Jean-Pierre_Dupont`), coche automatique lors d'un ajout manuel sur une valeur « À vérifier ».
+- **Installeur & OCR** : correction du chemin `{tmp}` pour l'installation automatique de Tesseract et repli sur `eng` si `fra` est absent.
+
+Voir [CHANGELOG.md](CHANGELOG.md) pour le détail complet.
 
 ## ▶️ Utiliser
 
