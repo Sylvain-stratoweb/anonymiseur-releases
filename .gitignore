@@ -1,0 +1,8 @@
+# Fichiers parasites generes par des redirections batch (encodage casse)
+cr?ation*
+création*
+*.tmp
+*.log
+
+# Les installeurs vont dans les Releases, jamais dans le depot
+*.exe
